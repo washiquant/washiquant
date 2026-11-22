@@ -14,7 +14,7 @@ Desenvolvedor Back-End com foco na construção de aplicações em camadas, auto
 
 ---
 
-## 🛠️ Tecnologias & Ferramentass
+## 🛠️ Tecnologias & Ferramentas
 
 - **Back-End & APIs:** `C#` • `Python` • `.NET` • `FastAPI` • `Pydantic` • `RESTful APIs` • `POO`
 - **Banco de Dados & ORM:** `SQL` • `SQLAlchemy` • `SQLite` • `Modelagem Relacional`
