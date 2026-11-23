@@ -1,4 +1,4 @@
-# Washington Willian R. Moreira
+# Washington Willian R. Moreir
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=58A6FF&vCenter=true&width=680&lines=Desenvolvedor+Back-End+%7C+Python+%E2%80%A2+C%23+(.NET)+%E2%80%A2+SQL;Arquitetura+em+Camadas+%E2%80%A2+APIs+REST+%E2%80%A2+Testes+(Pytest)+%E2%80%A2+Docker)](https://git.io/typing-svg)
 
