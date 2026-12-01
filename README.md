@@ -4,7 +4,7 @@
 
 📍 Guarulhos, SP (Disponível para atuação em São Paulo/SP, Híbrido ou Remoto)  
 🎓 **Análise e Desenvolvimento de Sistemas** — Universidade São Judas Tadeu *(2026 – 2028)*  
-⚙️ **Qualificação Técnica Back-End C# / .NET (160h)** — SENAI São Caetano do Sul
+⚙️ **Qualificação Técnica Back-End C# / .NET** — SENAI São Caetano do Sul
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/washington-willian-roncador-moreira-04a0662b9/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_Web-F46C38?style=for-the-badge&logo=githubpages&logoColor=white)](https://washiquant.github.io/)
@@ -51,16 +51,16 @@ Trilha prática de engenharia de software, estruturas de dados e especializaçã
 | Domínio | Repositório | Foco Técnico |
 | :--- | :--- | :--- |
 | **Ecossistema C# & .NET** | [Laboratórios .NET & APIs](https://github.com/washiquant?tab=repositories) | POO (herança, polimorfismo, interfaces), coleções, LINQ, tratamento de exceções, APIs REST e integração com SQL Server. |
-| **APIs REST (Python)** | [Estudos Back-End Python](https://github.com/washiquant?tab=repositories) | Rotas assíncronas, validação de schemas, status codes HTTP e integração com bancos relacionais. |
-| **Algoritmos & Lógica** | [Pense em Python](https://github.com/washiquant/Pense-em-Python) & [HackerRank](https://github.com/washiquant/python-challenges) | Estruturas de dados, recursividade, manipulação de matrizes/strings e resolução de problemas algorítmicos. |
-| **Automação & Cloud** | [Scripts & IA Aplicada](https://github.com/washiquant?tab=repositories) | Scripts CLI de produtividade em Python e fundamentos de Inteligência Artificial Generativa (Google Cloud). |
+| **APIs REST (Python)** | [Estudos Back-End Python](https://github.com/washiquant/FastAPI-estudos) | Rotas assíncronas, validação de schemas, status codes HTTP e integração com bancos relacionais. |
+| **Algoritmos & Lógica** | [Pense em Python](https://github.com/washiquant/Pense-em-Python) & [HackerRank](https://github.com/washiquant/tools-challenges) | Estruturas de dados, recursividade, manipulação de matrizes/strings e resolução de problemas algorítmicos. |
+| **Automação & Cloud** | [Scripts & IA Aplicada](https://github.com/washiquant/Antigravity-SENAI) | Scripts CLI de produtividade em Python e fundamentos de Inteligência Artificial Generativa (Google Cloud). |
 
 ---
 
 ## 🎓 Formação & Certificações
 
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — *Universidade São Judas Tadeu (Conclusão: Dez/2028)*
-- **Qualificação Profissional: Desenvolvedor Back-End C# / .NET (160h)** — *SENAI São Caetano do Sul*
+- **Qualificação Profissional: Desenvolvedor Back-End C# / .NET** — *SENAI São Caetano do Sul*
 - **Certificações & Formação Complementar:**
   - 🏆 **Python (Basic) Certificate** — *HackerRank*
   - 🏆 **Fundamentos de Inteligência Artificial Generativa (Google Cloud)** — *SENAI*
