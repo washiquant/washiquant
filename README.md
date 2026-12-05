@@ -28,7 +28,7 @@ Desenvolvedor Back-End com foco na construção de aplicações em camadas, APIs
 Sistema back-end desenvolvido para automatizar a coleta e a avaliação financeira de lotes corporativos de notebooks em leilões.
 - **Arquitetura & Engenharia:** Estruturado sob **Clean Architecture** (`Domain`, `Application`, `Infrastructure` e `API`), isolando regras de domínio e contratos de repositório (**Repository Pattern** e **Injeção de Dependência**).
 - **Modelagem & Qualidade:** Implementação de DTOs imutáveis com `record` em C# (igualdade baseada em valor) e cobertura de regras de negócio com testes unitários automatizados em **xUnit**.
-- **Stack:** `C#` • `.NET` • `ASP.NET Core` • `Clean Architecture` • `SOLID` • `xUnit
+- **Stack:** `C#` • `.NET` • `ASP.NET Core` • `Clean Architecture` • `SOLID` • `xUnit`
 
 ### 2. 📦 [Controle de Entregas & Painel Analítico](https://github.com/washiquant/projetos-python/tree/main/controle-entregas)
 Sistema de gestão financeira e operacional criado para substituir controles manuais de entregas, projetado com separação de responsabilidades (*UI / Services / Data Access*) e ambiente isolado.
